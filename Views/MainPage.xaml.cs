@@ -93,6 +93,7 @@ public partial class MainPage : ContentPage
         else
         {
             habit.CompletedToday = false;
+            habit.Streak = 0;
 
             habit.CardColor =
                 Color.FromArgb("#2D2D2D");
